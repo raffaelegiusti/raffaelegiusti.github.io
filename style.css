@@ -37,6 +37,10 @@ background:linear-gradient(105deg,transparent 30%,rgba(255,255,255,.8) 48%,rgba(
 .btn:hover::after{animation:sheen 1.1s cubic-bezier(.4,.1,.3,1)}
 @keyframes sheen{from{opacity:1;transform:translateX(-110%)}to{opacity:1;transform:translateX(110%)}}
 
+.social{margin-top:28px;font:500 1.15rem/1 var(--head);letter-spacing:.06em}
+.social a{color:var(--ink);text-decoration:underline;text-decoration-color:var(--gold);text-decoration-thickness:2px;text-underline-offset:6px}
+.social a:hover{color:var(--gold-ink)}
+
 h2{font:500 clamp(2.2rem,6vw,4rem)/1 var(--head);margin-bottom:40px;max-width:16em;text-wrap:balance}
 h3{font:500 1.7rem/1.1 var(--head)}
 
