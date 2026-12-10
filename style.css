@@ -17,6 +17,9 @@ a:focus-visible{outline:2px solid var(--gold-ink);outline-offset:4px}
 .top{position:fixed;inset:0 0 auto 0;z-index:5;display:flex;justify-content:space-between;align-items:baseline;
 padding:16px var(--pad) 28px;background:linear-gradient(var(--paper) 45%,transparent);font:500 1.3rem/1 var(--head);letter-spacing:.06em}
 .top a{text-decoration:none}
+.top nav{display:flex;gap:28px}
+.top a:first-child{white-space:nowrap}
+@media(max-width:480px){.top{font-size:1.15rem}.top nav{gap:14px}}
 .top a:hover{color:var(--gold-ink)}
 
 main{position:relative;z-index:3;padding:0 var(--band) 0 var(--pad)}
@@ -25,7 +28,9 @@ section{max-width:60rem;padding:clamp(72px,14vh,150px) 0}
 h1{font:500 clamp(3.6rem,12.5vw,9.5rem)/.9 var(--head);letter-spacing:-.01em}
 .lead{max-width:30em;font-size:clamp(1.15rem,2.2vw,1.4rem);color:var(--soft)}
 h1 span,h2 span,h3 span{color:var(--gold-hd)}
-.lead span,.about span{color:var(--gold-ink)}
+.lead span,.about span,dd span{color:var(--gold-ink)}
+
+.hero.short{min-height:64svh}
 
 .btn{align-self:flex-start;display:inline-block;padding:15px 28px;position:relative;overflow:hidden;isolation:isolate;
 background:linear-gradient(115deg,#d9a42c,#c48a17);
@@ -55,6 +60,7 @@ h3{font:500 1.7rem/1.1 var(--head)}
 .steps strong{font:500 1.6rem/1.1 var(--head)}
 
 .about{max-width:34em;margin-bottom:36px}
+.note{max-width:34em;margin-top:24px;font-size:.9rem;color:var(--mute)}
 .fact{display:grid;gap:2px 40px;padding:14px 0;border-top:1px solid var(--rule)}
 .fact:last-child{border-bottom:1px solid var(--rule)}
 dt{font:600 1.15rem/1.6 var(--head);letter-spacing:.04em;color:var(--gold-ink)}
