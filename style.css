@@ -76,3 +76,20 @@ footer{position:relative;z-index:3;padding:40px var(--band) 48px var(--pad);colo
 .js [data-trace]{opacity:.2;transition:opacity .7s}
 .js [data-trace].lit{opacity:1}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.js [data-trace]{transition:none}.btn:hover::after,.btn.hit::after{animation:none}}
+
+/* cases page: a calmer, document-like layout with no crack */
+.cases main{padding:0 var(--pad)}
+.cases footer{padding:40px var(--pad) 48px}
+.cases section{max-width:none}
+.cases .hero.short{min-height:52svh}
+.cases h1{font-size:clamp(3rem,9vw,7rem)}
+.case-file{padding:20px 0 56px}
+.crack-rule{display:block;width:100%;height:28px;overflow:visible}
+.crack-rule path{fill:none;stroke:var(--ink);stroke-width:1.2;vector-effect:non-scaling-stroke;stroke-linejoin:round}
+.case{display:grid;gap:28px 56px;padding:44px 0 64px}
+.case-title b{display:block;font:500 clamp(3rem,6vw,5rem)/1 var(--head);color:var(--gold-hd)}
+.case h2{font-size:clamp(1.8rem,3vw,2.6rem);margin:8px 0 0;max-width:12em}
+.case-body{display:grid;gap:28px 40px}
+.case dd{color:var(--soft);font-size:1.02rem}
+@media(min-width:820px){.case-body{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(min-width:1280px){.case{grid-template-columns:minmax(14rem,20rem) 1fr}}
